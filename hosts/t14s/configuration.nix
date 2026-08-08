@@ -67,8 +67,8 @@
       };
 
       monospace = {
-        #package = pkgs.fira;
-	name = "Fira Mono";
+        package = pkgs.maple-mono.opentype;
+	name = "Maple Mono";
       };
     };
   };

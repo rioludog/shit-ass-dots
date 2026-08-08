@@ -66,7 +66,7 @@
 
   # set flake path for nix helper
   programs.nh = {
-    flake = "nixos/";
+    flake = "$HOME/nixos/";
   };
 
   # set timezone
@@ -115,6 +115,7 @@
     noto-fonts
     nerd-fonts.symbols-only
     dejavu_fonts
+    maple-mono.opentype
   ];
   
   # tty polkit
