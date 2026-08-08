@@ -10,7 +10,7 @@
       "nrs" = "nh os switch";
       "nrb" = "nh os boot";
       "ngc" = "sudo nh clean all";
-      "ncu" = "sudo nix-channel --update && nix flake update --flake /etc/nixos";
+      "ncu" = "sudo nix-channel --update && nix flake update --flake $HOME/nixos";
     };
   };
 }
