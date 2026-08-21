@@ -90,7 +90,7 @@
       ];
 
       trackpad_natural_scrolling = 1;
-      click_method = 2; # 1 button areas, 2 clickfinger
+      trackpad_click_method = 2; # 1 button areas, 2 clickfinger
       xkb_rules_layout = "us,us";
       xkb_rules_variant = "colemak_dh,";
       xkb_rules_options = "grp:lalt_lshift_toggle,caps:backspace";
