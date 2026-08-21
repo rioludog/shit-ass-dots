@@ -52,6 +52,7 @@
 
     # games
     dolphin-emu
+    prismlauncher
     #starship-sf64
     #dusklight 
     #hedgemodmanager
