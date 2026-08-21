@@ -7,7 +7,7 @@
       "soteria"
 
 
-      "swaybg -i ~/Pictures/Wallpapers/gruvbox_girl.png"
+      "swaybg -i $(find $HOME/nixos/wallpapers/gruvbox/. -type f | shuf -n1) -m fill &"
       "waybar"
       #"swayosd-server"
       #"soteria"
