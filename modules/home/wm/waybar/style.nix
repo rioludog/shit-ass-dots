@@ -16,7 +16,8 @@
       color: @base02;
     }
 
-    #workspaces {
+    .modules-center #workspaces button {
+      color: @base07
     }
 
     .modules-center #workspaces button.active {
