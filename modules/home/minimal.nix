@@ -4,6 +4,7 @@
   programs.home-manager.enable = true;
   nixpkgs.config.allowunfree = true;
   home.packages = with pkgs; [
+    efivar
     #basic packages needed on all systems
     nemo-with-extensions
     file-roller
