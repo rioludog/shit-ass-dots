@@ -54,6 +54,7 @@
     dolphin-emu
     prismlauncher
     #starship-sf64
+    libreoffice
     #dusklight 
     #hedgemodmanager
   ];
