@@ -2,7 +2,7 @@
 {
   wayland.windowManager.mango = {
     settings = {
-      bind = [
+      binds = [
       "SUPER,Return,spawn,kitty"
       "SUPER,q,killclient"
       "SUPER,r,reload_config"
