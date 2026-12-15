@@ -3,8 +3,8 @@
 {
   programs.rofi = {
     enable = true;
-    font = lib.mkForce "Fira Sans Semibold 11";
-    location = "top";
+    settings.font = lib.mkForce "Fira Sans Semibold 11";
+    settings.location = 2; #top
     theme = let
       inherit (config.lib.formats.rasi) mkLiteral;
     in {
@@ -14,7 +14,7 @@
 	width = mkLiteral "68%";
 	anchor = mkLiteral "north";
 	children = [ "horibox" ];
-	y-offset = mkLiteral "-33";
+	y-offset = mkLiteral "-15";
       };
 
       horibox = {
