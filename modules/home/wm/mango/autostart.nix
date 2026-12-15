@@ -1,7 +1,7 @@
 { config, pkgs, inputs, ... }:
 {
   wayland.windowManager.mango.settings = {
-    exec-once = [
+    exec_once = [
       #### remove these two lines when mangowm fixes wayland.windowManager.mango.systemd.enable
       "systemctl --user start mango-session.target"
       "soteria"
