@@ -13,7 +13,7 @@
 	        notify.enable = false;
 	        mini-notify.enable = true;
 	        mini-basics.enable = true;
-	        hardtime.enable = true;
+	        #hardtime.enable = true;
 
 	        treesitter = {
 	          enable = true;
