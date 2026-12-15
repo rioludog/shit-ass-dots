@@ -10,8 +10,9 @@
       "SUPER,m,quit"
       "SUPER+SHIFT,m,spawn, poweroff"
 
-      "SUPER,b,spawn,firefox"
+      "SUPER,b,spawn,librewolf"
       "SUPER,c,spawn,nemo"
+      "SUPER,g,spawn,steam"
 
       "NONE,XF86AudioRaiseVolume,spawn,swayosd-client --output-volume raise"
       "NONE,XF86AudioLowerVolume,spawn,swayosd-client --output-volume lower"
@@ -86,7 +87,6 @@
       ];
 
       switchbind = [
-        "fold,spawn,hyprlock --no-fade-in"
       ];
 
       trackpad_natural_scrolling = 1;
