@@ -11,6 +11,8 @@
 
 	./../../modules/home/firefox.nix
 
+	./../../modules/home/librewolf.nix
+
 	./../../modules/home/kitty.nix
 
 	./../../modules/home/fish.nix
@@ -51,11 +53,13 @@
     gimp
 
     # games
-    dolphin-emu
+    #dolphin-emu
     prismlauncher
+    #dolphin-emu-primehack
+    dolphin-emu
     #starship-sf64
-    libreoffice
     #dusklight 
     #hedgemodmanager
+    libreoffice
   ];
 }
